@@ -1,0 +1,371 @@
+html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      display: flex;
+	  background-image: url('https://zupimages.net/up/24/02/851q.png');
+	  background-repeat: repeat;
+  	  background-color: #dadada;
+  	  background-size: 500px;
+    }
+
+    .sidebar {
+      width: 250px;
+      height: 100vh;
+	  background: #913e30;
+      overflow-y: auto;
+      padding: 20px;
+      box-sizing: border-box;
+      z-index: 10;
+    }
+
+    .sidebar-section {
+      margin-bottom: 20px;
+      padding-bottom: 20px;
+    }
+    
+         .sidebar::-webkit-scrollbar{
+  width: 4px;
+  }
+  .sidebar::-webkit-scrollbar-thumb{
+  background-image: linear-gradient(to bottom, rgb(70, 6, 6) 0%, rgb(198, 3, 3) 100%);
+  }
+
+    .sidebar-section:last-child {
+      border-bottom: none;
+    }
+
+    .sidebar-section h3 {
+      margin: 0 0 5px 0;
+      font-size: 16px;
+      font-weight: 300;
+      color: white;
+      font-family: 'Osake';
+    }
+
+    .sidebar-section p {
+      font-size: 12px;
+      line-height: 1.5;
+      color: white;
+      font-family: 'Roboto';
+      margin: 0;
+    }
+
+    .sidebar input[type="text"] {
+      width: 182px;
+      background: rgba(13, 13, 13, 0.8);
+      font-size: 14px;
+      border: none;
+      box-shadow: 0 0 4px 0px #0d0d0d;
+      font-family: 'Cinzel';
+      padding: 10px 8px 10px 8px;
+      color: white;
+    }
+
+    .sidebar label {
+      display: block;
+      margin-bottom: 7px;
+      font-size: 14px;
+      font-family: 'Roboto';
+      cursor: pointer;
+      color: white;
+    }
+
+    .sidebar input[type="checkbox"] {
+      margin-right: 8px;
+      cursor: pointer;
+    }
+
+    .sidebar button {
+    width: 100%;
+    padding: 10px;
+    background: rgba(19, 19, 19, 0.6);
+    border: none;
+    color: white;
+    font-weight: 500;
+    font-size: 12px;
+    font-family: 'Roboto';
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: 0.3s;
+    box-shadow: 0 0 10px 1px #000000bd;
+    }
+
+    .sidebar button:hover {
+    color: #bf3131 !important
+    }
+
+	.sidebar .cat-separator{
+		height: 1px;
+		background: linear-gradient(-90deg, #75644f 0%, #e1e1e1 80%, white 100%);
+		margin-bottom: 15px;
+	}
+
+    #graphe-container {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+	  background: #0d0d0db0;
+    }
+    
+    ::selection{
+    background: transparent;
+    }
+    
+    .sidebar-section input[type="checkbox"]:checked {
+    background-color: #C21108;
+}
+
+input[type="checkbox"][data-type="amitié"]:checked {
+  background: #34A477;
+}
+input[type="checkbox"][data-type="respect"]:checked {
+  background: #2F8166;
+}
+input[type="checkbox"][data-type="admiration"]:checked {
+  background: #F7FF4F;
+}
+input[type="checkbox"][data-type="affection"]:checked {
+  background: #DC7AAD;
+}
+input[type="checkbox"][data-type="simp"]:checked {
+  background: #CF458D;
+}
+
+input[type="checkbox"][data-type="maître"]:checked {
+  background: #3C6EB7;
+}
+input[type="checkbox"][data-type="élève"]:checked {
+  background: #53B1EB;
+}
+input[type="checkbox"][data-type="professionnel"]:checked {
+  background: #ACBFD7;
+}
+input[type="checkbox"][data-type="famille"]:checked {
+  background: #D7EDFB;
+}
+
+input[type="checkbox"][data-type="compliqué"]:checked {
+  background: #E1D268;
+}
+input[type="checkbox"][data-type="rivalité"]:checked {
+  background: #FFCC80;
+}
+input[type="checkbox"][data-type="peur"]:checked {
+  background: #EFA917;
+}
+input[type="checkbox"][data-type="jalousie"]:checked {
+  background: #E66A1A;
+}
+input[type="checkbox"][data-type="hostilité"]:checked {
+  background: #BB2424;
+}
+
+
+
+input[type="checkbox"][data-type="amitié"]:checked {
+  background: #34A477;
+}
+input[type="checkbox"][data-type="respect"]:checked {
+  background: #1F6146;
+}
+.daltonien-profile input[type="checkbox"][data-type="admiration"]:checked {
+  background: #759BF4;
+}
+.daltonien-profile input[type="checkbox"][data-type="affection"]:checked {
+  background: #3365B4;
+}
+.daltonien-profile input[type="checkbox"][data-type="simp"]:checked {
+  background: #535660;
+}
+
+.daltonien-profile input[type="checkbox"][data-type="maître"]:checked {
+  background: #C2C7CF;
+}
+.daltonien-profile input[type="checkbox"][data-type="élève"]:checked {
+  background: #FFED54;
+}
+.daltonien-profile input[type="checkbox"][data-type="professionnel"]:checked {
+  background: #5A5648;
+}
+.daltonien-profile input[type="checkbox"][data-type="famille"]:checked {
+  background: #98927A;
+}
+
+.daltonien-profile input[type="checkbox"][data-type="compliqué"]:checked {
+  background: #27272C;
+}
+.daltonien-profile input[type="checkbox"][data-type="rivalité"]:checked {
+  background: #98A5C9;
+}
+.daltonien-profile input[type="checkbox"][data-type="peur"]:checked {
+  background: #FFFFFF;
+}
+.daltonien-profile input[type="checkbox"][data-type="jalousie"]:checked {
+  background: #F1E3A3;
+}
+.daltonien-profile input[type="checkbox"][data-type="hostilité"]:checked {
+  background: #E7CF5F;
+}
+    
+
+    
+input[type="checkbox"][data-group="Kumo"]:checked {
+  background: #ccaf4a;
+}
+input[type="checkbox"][data-group="Kiri"]:checked {
+  background: #6685a0;
+}
+input[type="checkbox"][data-group="Homura"]:checked {
+  background: #689465;
+}
+input[type="checkbox"][data-group="Errants"]:checked {
+  background: #85231a;
+}
+    
+}
+    
+    .sidebar-section #searchName p{
+	outline: none;
+}
+
+.sidebar-section #searchName:focus{
+outline: none;
+}
+    
+    .inputbox:focus{
+	outline: none;
+}
+    
+    .sidebar-section input[type="checkbox"]{
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    width: 16px;
+    height: 16px;
+    box-shadow: 0px 0 3px 0px #0e0e0e;
+    border-radius: 4px;
+    background-color: #1c1c1c;
+    vertical-align: middle;
+    margin-right: 6px;
+    margin-top: -3px;
+	margin-bottom: 1px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+    #graphe {
+      width: 100%;
+      height: 100%;
+      background: transparent;
+      touch-action: none;
+      cursor: grab;
+      display: block;
+    }
+
+    .link { 
+      stroke-width: 2px; 
+      opacity: 0.7;
+      fill: none;
+    }
+
+    .node-image {
+      pointer-events: none;
+      clip-path: circle(35px at 35px 35px);
+    }
+    
+    .node-name-bg {
+  fill: rgba(0, 0, 0, 0.5);  /* ← Couleur du fond */
+}
+
+    .node-name-bg.pnj{
+  fill: rgba(105, 105, 105, 0.5);  /* ← Couleur du fond */
+}
+    
+    .node text {
+      font-size: 14px;
+      fill: white;
+      padding-top: 5px;
+      font-family: 'Cinzel';
+      text-anchor: middle;
+    }
+
+    .node { cursor: pointer; }
+    
+    .node.selected circle {
+      stroke-width: 10;
+      filter: drop-shadow(0 0 8px currentColor);
+    }
+    
+    @keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
+}
+
+.node.selected circle {
+  stroke-width: 10;
+  filter: drop-shadow(0 0 8px #ffe0b3);
+  animation: pulse 2s ease-in-out infinite;
+}
+    
+.relation-item {
+  background: rgba(13, 13, 13, 0.5);
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #3a3a3a;
+}
+
+.relation-item select {
+  margin-bottom: 10px;
+}
+
+.relation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.relation-header span {
+  font-family: 'Roboto';
+  color: #a79c99;
+  font-size: 12px;
+}
+
+
+
+/* Couleurs pour les options de groupes */
+#persoGroupe option[value="Kumo"] {
+  color: #ccaf4a;
+  font-weight: bold;
+}
+
+#persoGroupe option[value="Homura"] {
+  color: #689465;
+  font-weight: bold;
+}
+
+#persoGroupe option[value="Kiri"] {
+  color: #6685a0;
+  font-weight: bold;
+}
+
+#persoGroupe option[value="Errants"] {
+  color: #85231a;
+  font-weight: bold;
+}
+    
+    

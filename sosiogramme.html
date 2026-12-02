@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <title>SoSiogramme</title>
+  <meta charset="UTF-8" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://valamyrr.github.io/Sociogramme/style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.cdnfonts.com/css/osake" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Bodoni+Moda+SC:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Cinzel:wght@400..900&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /> 
+
+</head>
+<body><div class="sidebar">
+  <div style="margin-bottom: 10px; padding-bottom: 0px;" class="sidebar-section">
+    <h3>Description</h3>
+    <div class="cat-separator"></div>
+    <p>Cliquez sur un personnage pour afficher ses relations. Cliquez à nouveau pour les masquer.</p>
+    <button id="resetBtn">Réinitialiser</button>
+    <button id="showBtn">Tout Afficher</button>
+  </div>
+
+  <div class="sidebar-section">
+    <h3>Rechercher</h3>
+    <div class="cat-separator"></div>
+    <input style="margin-bottom: -20px;" type="text" id="searchName" placeholder="Nom du personnage...">
+  </div>
+
+  <div class="sidebar-section">
+    <h3>Options</h3>
+    <div class="cat-separator"></div>
+    <label><input type="checkbox" checked id="toggle-pnjs">Afficher PNJs</label>
+    <label><input type="checkbox" checked id="toggle-pjs">Afficher PJs</label>
+    <label><input type="checkbox" checked id="toggle-free">Organisation Libre</label> 
+    <label><input type="checkbox" id="toggle-rhrp">Afficher Relations HRP</label>
+    <label><input type="checkbox" id="toggle-daltonien">Mode Daltonien</label>
+    <button id="import">Importer Organisation</button>
+    <button id="export">Exporter Organisation</button>
+    <input type="file" id="importInput" accept=".json" style="display:none"/>
+  </div>
+  
+  <div style="margin-top: 10px; margin-bottom: 10px; padding-bottom: 0px;" class="sidebar-section">
+    <h3 style="margin-top: -15px;">Groupes</h3>
+    <div class="cat-separator"></div>
+    <label><input type="checkbox" checked data-group="Kumo">Kumo</label>
+    <label><input type="checkbox" checked data-group="Homura">Homura</label>
+    <label><input type="checkbox" checked data-group="Kiri">Kiri</label>
+    <label><input type="checkbox" checked data-group="Errants">Errants</label>
+  </div>
+  <button id="toggleGroupesBtn" style="margin-top: 10px;">Tout décocher</button>
+
+  <div style="margin-top: 10px; margin-bottom: 0px; padding-bottom: 0px;" class="sidebar-section">
+    <h3 style="">Relations</h3>
+    <div class="cat-separator"></div>
+    <label><input type="checkbox" checked data-type="amitié">Amitié</label>
+    <label><input type="checkbox" checked data-type="respect">Respect</label>
+    <label><input type="checkbox" checked data-type="admiration">Admiration</label>
+    <label><input type="checkbox" checked data-type="affection">Affection</label>
+    <label><input type="checkbox" checked data-type="simp">Simp</label>
+    
+    <label><input type="checkbox" checked data-type="maître">Maître</label>
+    <label><input type="checkbox" checked data-type="élève">Elève</label>
+    <label><input type="checkbox" checked data-type="professionnel">Professionnel</label>
+    <label><input type="checkbox" checked data-type="famille">Famille</label>
+    
+    
+    <label><input type="checkbox" checked data-type="compliqué">Compliqué</label>
+    <label><input type="checkbox" checked data-type="rivalité">Rivalité</label>
+    <label><input type="checkbox" checked data-type="peur">Peur</label>
+    <label><input type="checkbox" checked data-type="jalousie">Jalousie</label>
+    <label><input type="checkbox" checked data-type="hostilité">Hostilité</label>
+  </div>
+  <button id="toggleRelationsBtn" style="margin-top: 10px;">Tout décocher</button>
+
+    <div class="sidebar-section" style="margin-top:10px"><p>Crédits : Sources d'Aki d'<a href="https://ariesten.forumactif.com/">Ariesten</a>, inspiré de leur <a href="https://ariesten.forumactif.com/h33-sociogramme">sociogramme</a>.</p></div>
+</div><div id="graphe-container">
+  <svg id="graphe">
+    <defs id="arrowDefs"></defs>
+  </svg>
+</div>
+
+ 
+</div>
+<script type="text/javascript" src="https://valamyrr.github.io/SoSiogramme/module.js"></script>
+</body>
+</html>

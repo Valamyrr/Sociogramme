@@ -1,0 +1,74 @@
+name: Ajouter une relation
+description: Ajouter une flèche ou double-flèche entre deux personnages
+title: "[Ajouter] Relation : xxx"
+labels: ["ajout","relation"]
+body:
+  - type: input
+    id: nom1
+    attributes:
+      label: Perso 1
+      placeholder: Naruto
+    validations:
+      required: true
+
+  - type: input
+    id: nom2
+    attributes:
+      label: Perso 2
+      placeholder: Sasuke
+    validations:
+      required: true
+
+  - type: dropdown
+    id: typeAversB
+    attributes:
+      label: Perso 1 > Perso 2
+      options:
+        - affection
+        - amitié
+        - compliqué
+        - famille
+        - maître
+        - élève
+        - hostilité
+        - respect
+        - rivalité
+        - jalousie
+        - peur
+        - admiration
+        - professionnel
+        - simp pnj (hrp)
+    validations:
+      required: true
+      
+  - type: dropdown
+    id: typeBversA
+    attributes:
+      label: Perso 2 > Perso 1
+      options:
+        - RIEN
+        - affection
+        - amitié
+        - compliqué
+        - famille
+        - maître
+        - élève
+        - hostilité
+        - respect
+        - rivalité
+        - jalousie
+        - peur
+        - admiration
+        - professionnel
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - rp
+        - hrp
+    validations:
+      required: true
