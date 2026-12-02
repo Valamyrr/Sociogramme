@@ -17,7 +17,6 @@ const relationsColors = {
   respect: "#2F8166",
   admiration: "#F7FF4F",
   affection: "#DC7AAD",
-  simp : "#CF458D",
 	
   maître: "#3C6EB7",
   élève: "#53B1EB",
@@ -35,7 +34,6 @@ const relationsColorsDalto = {
   respect: "#5A5648",
   admiration: "#FFED54",
   affection: "#C2C7CF",
-  simp : "#535660",
 	
   maître: "#3365B4",
   élève: "#759BF4",
@@ -62,8 +60,7 @@ const relationsLabels = {
   peur: "Peur",
   jalousie: "Jalousie",
   professionnel: "Professionnel",
-  admiration: "Admiration",
-  simp: "Simp"
+  admiration: "Admiration"
 };
 
 function getRelationLabel(type) {
