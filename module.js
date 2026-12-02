@@ -719,7 +719,7 @@ toggleGroupesBtn.addEventListener("click", () => {
 document.getElementById("export").addEventListener("click",()=>{
   var element = document.createElement('a');
   element.setAttribute('href', 'data:application/json;charset=utf-8,' + encodeURIComponent(JSON.stringify(personnages, null,4)));
-  element.setAttribute('download', "sosiogramme.json");
+  element.setAttribute('download', "sociogramme.json");
   element.style.display = 'none';
   document.body.appendChild(element);
   element.click();
