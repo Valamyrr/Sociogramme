@@ -6,10 +6,10 @@ let width = grapheContainer.clientWidth*2;
 let height = grapheContainer.clientHeight*2;
 
 const groupes = {
-  Kumo: "#ccaf4a",
-  Homura: "#689465",
-  Kiri: "#6685a0",
-  Errants: "#85231a"
+  GroupeA: "#ccaf4a",
+  GroupeB: "#689465",
+  GroupeC: "#6685a0",
+  GroupeD: "#85231a"
 };
 
 const relationsColors = {
@@ -86,7 +86,7 @@ function csvToJson(csv) {
 let nomsPersos = [];
 let relations = [];
 let xhr = new XMLHttpRequest();
-xhr.open('GET', 'https://valamyrr.github.io/SoSiogramme/personnages.csv', false);
+xhr.open('GET', 'https://valamyrr.github.io/Sociogramme/personnages.csv', false);
 xhr.send(null);
 if (xhr.status === 200) {
   const csvText = xhr.responseText;
@@ -96,7 +96,7 @@ if (xhr.status === 200) {
 }
 
 xhr = new XMLHttpRequest();
-xhr.open('GET', 'https://valamyrr.github.io/SoSiogramme/relations.csv', false);
+xhr.open('GET', 'https://valamyrr.github.io/Sociogramme/relations.csv', false);
 xhr.send(null);
 if (xhr.status === 200) {
   const csvText = xhr.responseText;
